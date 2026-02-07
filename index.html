@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GHANSHYAM JANGIR | Web Developer • Data Analyst</title>
+  <meta name="description" content="Portfolio of GHANSHYAM JANGIR - Web Page Developer, Data Analyst & Data Management Executive. Company + Freelance experience." />
+
+  <meta property="og:title" content="GHANSHYAM JANGIR | Web Developer • Data Analyst" />
+  <meta property="og:description" content="Web Development + Google Automation (MIS/Tracker) • 5+ years (Company + Freelance)" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --card:#111827;
+      --card2:#0f172a;
+      --text:#e5e7eb;
+      --muted:#9ca3af;
+      --accent:#22c55e;
+      --accent2:#60a5fa;
+      --border:rgba(255,255,255,.08);
+      --shadow: 0 14px 50px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1100px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+      background:
+        radial-gradient(900px 500px at 12% 8%, rgba(34,197,94,.18), transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, rgba(96,165,250,.18), transparent 60%),
+        linear-gradient(180deg, #070a10, var(--bg));
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:var(--max); margin:0 auto; padding:22px}
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,15,23,.6);
+      border-bottom:1px solid var(--border);
+    }
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 22px; max-width:var(--max); margin:0 auto;}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.3px}
+    .dot{
+      width:10px; height:10px; border-radius:50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow:0 0 0 4px rgba(34,197,94,.15);
+    }
+    .links{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end}
+    .links a{
+      color:var(--muted);
+      padding:8px 10px;
+      border-radius:12px;
+      transition:.2s ease;
+    }
+    .links a:hover{color:var(--text); background:rgba(255,255,255,.06)}
+
+    .hero{padding:34px 0 22px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      .links{justify-content:flex-start}
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(17,24,39,.9), rgba(15,23,42,.9));
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .pad{padding:22px}
+    .tag{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color:var(--muted);
+      font-size:13px;
+    }
+    .tag b{color:var(--text)}
+    h1{
+      margin:14px 0 10px;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height:1.08;
+      letter-spacing:-.6px;
+    }
+    .lead{
+      margin:0;
+      color:var(--muted);
+      font-size: 15.5px;
+    }
+    .hl{
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color: transparent;
+    }
+    .cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:16px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:11px 14px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      font-weight:600;
+      transition:.2s ease;
+      cursor:pointer;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.07)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(34,197,94,.85), rgba(96,165,250,.85));
+      border:1px solid rgba(255,255,255,.15);
+      color:#071018;
+    }
+    .btn.primary:hover{filter:brightness(1.05)}
+
+    .mini{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+      margin-top:16px;
+    }
+    .pill{
+      padding:12px 12px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .pill .k{color:var(--muted); font-size:12px}
+    .pill .v{font-weight:700; margin-top:4px}
+
+    .avatar{
+      height:100%;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      gap:14px;
+    }
+    .profile{
+      display:flex;
+      gap:14px;
+      align-items:center;
+      padding:16px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .pfp{
+      width:56px; height:56px; border-radius:16px;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(255,255,255,.22), transparent 40%),
+        linear-gradient(135deg, rgba(34,197,94,.6), rgba(96,165,250,.6));
+      border:1px solid rgba(255,255,255,.12);
+    }
+    .profile .name{font-weight:800}
+    .profile .role{color:var(--muted); font-size:13px; margin-top:2px}
+
+    section{padding:18px 0}
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
+      margin:0 0 10px;
+    }
+    .section-title h2{margin:0; font-size:20px; letter-spacing:-.2px}
+    .section-title p{margin:0; color:var(--muted); font-size:13px}
+
+    .cols{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    @media (max-width: 900px){.cols{grid-template-columns:1fr}}
+    .list{display:grid; gap:10px}
+    .item{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      border-radius:16px;
+      padding:14px;
+    }
+    .item h3{margin:0 0 6px; font-size:15.5px}
+    .item p{margin:0; color:var(--muted); font-size:13.5px}
+    .badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+    .badge{
+      font-size:12px;
+      color:var(--muted);
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      padding:6px 10px;
+      border-radius:999px;
+    }
+
+    .projects{display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px}
+    @media (max-width: 1000px){.projects{grid-template-columns:1fr 1fr}}
+    @media (max-width: 650px){.projects{grid-template-columns:1fr}}
+    .proj{
+      display:flex; flex-direction:column; gap:10px;
+      padding:16px;
+      border-radius:18px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      min-height:170px;
+    }
+    .proj .top{display:flex; align-items:flex-start; justify-content:space-between; gap:10px}
+    .proj .title{font-weight:800}
+    .proj .desc{color:var(--muted); font-size:13.5px; margin:0}
+    .proj a{
+      margin-top:auto;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      color:var(--text);
+      opacity:.9;
+      font-weight:700;
+      padding-top:6px;
+    }
+    .proj a:hover{opacity:1}
+
+    .note{
+      margin-top:10px;
+      padding:12px 14px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .foot{
+      padding:22px 0 50px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .hr{height:1px; background:var(--border); margin:10px 0 0}
+    .contact-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap:12px;
+    }
+    @media (max-width: 900px){.contact-grid{grid-template-columns:1fr}}
+    .contact-card{
+      padding:14px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+    }
+    .contact-card .k{color:var(--muted); font-size:12px}
+    .contact-card .v{font-weight:800; margin-top:6px; word-break:break-word}
+
+    .copy-row{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px}
+    .small-btn{padding:9px 12px; border-radius:12px; font-size:13px}
+
+    .toast{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      background: rgba(17,24,39,.95);
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:10px 12px;
+      color:var(--text);
+      font-size:13px;
+      box-shadow: var(--shadow);
+      display:none;
+      max-width: 320px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAV -->
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>GHANSHYAM JANGIR</span>
+      </div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="grid">
+        <div class="card pad">
+          <span class="tag">Available for <b>Freelance</b> • Web + Data</span>
+          <h1>
+            Web Page Developer <span class="hl">+</span> Data Analyst <br/>
+            who turns work into <span class="hl">business results</span>.
+          </h1>
+
+          <p class="lead">
+            5+ years experience: 4 years company + 1+ year ongoing freelance.
+            I build responsive websites, manage large datasets, and create reports/dashboards for smarter decisions.
+            <br/><br/>
+                      </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="https://www.linkedin.com/in/ghanshyam-jangir-753695177" target="_blank" rel="noopener">LinkedIn</a>
+
+            <!-- Your 2 Drive folders -->
+            <a class="btn" href="https://drive.google.com/drive/folders/1njFJGDAr4NpzR4l1BIqPmWqp9WnPPINu?usp=sharing" target="_blank" rel="noopener">Web Work (Drive)</a>
+            <a class="btn" href="https://drive.google.com/drive/folders/1-UVVjIUuMjgEgGrvSzWXtJ8k1oTUHoNN?usp=sharing" target="_blank" rel="noopener">Automation Work (Drive)</a>
+
+            <!-- Template buttons -->
+            <a class="btn" id="emailBtn" href="#">Email</a>
+            <a class="btn" id="waBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+
+          <div class="mini">
+            <div class="pill">
+              <div class="k">Core Focus</div>
+              <div class="v">Web • Data • MIS</div>
+            </div>
+            <div class="pill">
+              <div class="k">Location</div>
+              <div class="v">Jaipur</div>
+            </div>
+            <div class="pill">
+              <div class="k">Email</div>
+              <div class="v">Ghanshyamjangir334@gmail.com</div>
+            </div>
+            <div class="pill">
+              <div class="k">WhatsApp</div>
+              <div class="v"><a id="waMini" href="#" target="_blank" rel="noopener">+91 8529812503</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card pad avatar">
+          <div class="profile">
+            <div class="pfp" aria-hidden="true"></div>
+            <div>
+              <div class="name">GHANSHYAM JANGIR</div>
+              <div class="role">Web Developer • Data Analyst • Data Management</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <h3>What I do best</h3>
+            <p>✅ Responsive web pages • ✅ Landing pages • ✅ Data cleaning • ✅ MIS reports • ✅ Dashboards • ✅ Accuracy-driven data management</p>
+            <div class="badges">
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+              <span class="badge">JavaScript</span>
+              <span class="badge">Excel</span>
+              <span class="badge">Google Sheets</span>
+              <span class="badge">Reporting</span>
+            </div>
+          </div>
+
+          <div class="item">
+            <h3>Quick note</h3>
+            <p>Share your requirement — I’ll reply with a clear plan, timeline & deliverables.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-title">
+        <h2>About</h2>
+             </div>
+      <div class="card pad">
+        <p class="lead" style="margin:0">
+          I’m a results-driven <b>Web Page Developer, Data Analyst, and Data Management Executive</b> with <b>5+ years</b> experience.
+          I build clean, modern websites and transform raw data into meaningful insights.
+          <br/><br/>
+        </p>
+        <div class="note">
+          Due to company and client confidentiality, work samples are shared as demos/screenshots and safe materials.
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-title">
+        <h2>Skills</h2>
+       
+      </div>
+      <div class="cols">
+        <div class="card pad">
+          <h3 style="margin:0 0 10px">Web Page Development</h3>
+          <div class="badges">
+            <span class="badge">HTML5</span>
+            <span class="badge">CSS3</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">Responsive Design</span>
+            <span class="badge">Landing Pages</span>
+            <span class="badge">Website Optimization</span>
+            <span class="badge">Basic SEO</span>
+          </div>
+        </div>
+        <div class="card pad">
+          <h3 style="margin:0 0 10px">Google Sheets Automation & Data</h3>
+          <div class="badges">
+            <span class="badge">Google Sheets</span>
+            <span class="badge">Excel (Advanced)</span>
+            <span class="badge">MIS Reports</span>
+            <span class="badge">Trackers / IMS</span>
+            <span class="badge">Data Validation</span>
+            <span class="badge">Dashboards</span>
+            <span class="badge">KPI Tracking</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="section-title">
+        <h2>Experience</h2>
+             </div>
+      <div class="cols">
+        <div class="card pad">
+          <div class="list">
+            <div class="item">
+              <h3>Company Role — 4 Years</h3>
+              <p>
+                Web Page Developer / Data Analyst / Data Management Executive
+                <br/>• Built & maintained company web pages
+                <br/>• Managed business/customer data & reporting workflows
+                <br/>• Prepared MIS & analytical reports for management
+                <br/>• Improved data accuracy & efficiency
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="card pad">
+          <div class="list">
+            <div class="item">
+              <h3>Freelance — 1+ Year (Ongoing)</h3>
+              <p>
+                Web Page Developer & Data Support
+                <br/>• Built portfolio websites & landing pages
+                <br/>• Customized pages as per client requirements
+                <br/>• Reporting/automation support (as per needs)
+                <br/>• On-time delivery + clear communication
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-title">
+        <h2>Projects</h2>
+       
+      </div>
+
+      <div class="projects">
+        <div class="proj">
+          <div class="top">
+            <div class="title">Web Page / Website Work</div>
+            <span class="badge">Web</span>
+          </div>
+          <p class="desc">
+            Portfolio websites, landing pages, business web pages (HTML/CSS/JS).
+            <br/><br/><b>Folder:</b> Web page work samples.
+          </p>
+          <a href="https://drive.google.com/drive/folders/1njFJGDAr4NpzR4l1BIqPmWqp9WnPPINu?usp=sharing" target="_blank" rel="noopener">View Web Work (Drive) →</a>
+        </div>
+
+        <div class="proj">
+          <div class="top">
+            <div class="title">Google Automation / MIS / Tracker</div>
+            <span class="badge">Data</span>
+          </div>
+          <p class="desc">
+            Google Sheets automation, MIS reports, trackers/IMS, dashboards & validation systems.
+            <br/><br/><b>Folder:</b> Automation work samples.
+          </p>
+          <a href="https://drive.google.com/drive/folders/1-UVVjIUuMjgEgGrvSzWXtJ8k1oTUHoNN?usp=sharing" target="_blank" rel="noopener">View Automation Work (Drive) →</a>
+        </div>
+
+        <div class="proj">
+          <div class="top">
+            <div class="title">Data Management & Reporting</div>
+            <span class="badge">MIS</span>
+          </div>
+          <p class="desc">
+            Accurate data handling, validation checks, structured reporting and management-ready summaries.
+            <br/><br/><b>Note:</b> Work shared in a confidentiality-safe way.
+          </p>
+          <a href="https://drive.google.com/drive/folders/1-UVVjIUuMjgEgGrvSzWXtJ8k1oTUHoNN?usp=sharing" target="_blank" rel="noopener">Open Samples (Drive) →</a>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-title">
+        <h2>Contact</h2>
+              </div>
+
+      <div class="card pad">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="k">Email</div>
+            <div class="v"><a id="emailLink" href="#">Ghanshyamjangir334@gmail.com</a></div>
+            
+          </div>
+
+          <div class="contact-card">
+            <div class="k">WhatsApp</div>
+            <div class="v"><a id="waLink" href="#" target="_blank" rel="noopener">+91 8529812503</a></div>
+                     </div>
+
+          <div class="contact-card">
+            <div class="k">LinkedIn</div>
+            <div class="v"><a href="https://www.linkedin.com/in/ghanshyam-jangir-753695177" target="_blank" rel="noopener">Open Profile</a></div>
+          </div>
+
+          <div class="contact-card">
+            <div class="k">Drive Folders</div>
+            <div class="v">
+              <a href="https://drive.google.com/drive/folders/1njFJGDAr4NpzR4l1BIqPmWqp9WnPPINu?usp=sharing" target="_blank" rel="noopener">Web Work</a>
+              &nbsp;•&nbsp;
+              <a href="https://drive.google.com/drive/folders/1-UVVjIUuMjgEgGrvSzWXtJ8k1oTUHoNN?usp=sharing" target="_blank" rel="noopener">Automation Work</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+        <p class="lead" style="margin:12px 0 0">
+          <b>Hinglish:</b> Aap requirement share karo — main quick plan + best output deliver karunga 🚀
+        </p>
+      </div>
+    </section>
+
+    <div class="foot">
+      © <span id="y"></span> GHANSHYAM JANGIR •</div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+
+    // ====== Your links ======
+    const WEB_WORK = "https://drive.google.com/drive/folders/1njFJGDAr4NpzR4l1BIqPmWqp9WnPPINu?usp=sharing";
+    const AUTOMATION_WORK = "https://drive.google.com/drive/folders/1-UVVjIUuMjgEgGrvSzWXtJ8k1oTUHoNN?usp=sharing";
+    const LINKEDIN = "https://www.linkedin.com/in/ghanshyam-jangir-753695177";
+    const EMAIL_TO = "Ghanshyamjangir334@gmail.com";
+    const WHATSAPP_NUMBER = "918529812503"; // with country code
+
+    // ====== Professional pre-typed templates ======
+    const emailSubject = "Project Discussion";
+const emailBody = "Hi Ghanshyam, I saw your portfolio and want to discuss a project.";
+
+
+    const waMessage = "Hi Ghanshyam, I saw your portfolio and want to discuss a project.";
+
+
+    // ====== Utilities ======
+    const toastEl = document.getElementById("toast");
+    function showToast(msg){
+      toastEl.textContent = msg;
+      toastEl.style.display = "block";
+      clearTimeout(window.__t);
+      window.__t = setTimeout(()=>{ toastEl.style.display="none"; }, 2400);
+    }
+
+    async function copyText(text){
+      try{
+        await navigator.clipboard.writeText(text);
+        showToast("Copied ✅");
+      }catch(e){
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("Copied ✅");
+      }
+    }
+
+    // Build links
+    const mailtoHref = `mailto:${EMAIL_TO}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+    const waHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+
+    // Hero buttons
+    document.getElementById("emailBtn").setAttribute("href", mailtoHref);
+    document.getElementById("waBtn").setAttribute("href", waHref);
+    document.getElementById("waMini").setAttribute("href", waHref);
+
+    // Contact section
+    document.getElementById("emailLink").setAttribute("href", mailtoHref);
+    document.getElementById("waLink").setAttribute("href", waHref);
+
+    // Copy buttons
+    document.getElementById("copyEmailMsg").addEventListener("click", ()=> copyText(emailBody));
+    document.getElementById("copyWaMsg").addEventListener("click", ()=> copyText(waMessage));
+  </script>
+</body>
+</html>
